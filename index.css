@@ -1,0 +1,179 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: 30px;
+}
+header{
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        background-color: brown;
+        color: beige;
+        align-items: center;
+        padding: 20px;
+
+    }
+    ul{
+        display: flex;
+        gap: 3rem;
+        list-style: none;
+
+    }
+    a{
+        color: aliceblue;
+        text-decoration: none;
+        
+    }
+    nav{
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+    span{
+        color: rgb(17, 0, 255);
+    }
+    button{
+        background-color: white;
+        color: black;
+        border: none;
+        padding: 8px;
+        border-radius: 30px;
+        font-weight: bold;
+    }
+    .acceuil{erer
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 80px;
+        line-height: 1,8;
+        margin: 90px
+
+    }
+    .desciption p{
+         font-size: 30px;
+
+    }
+    .info{
+        background-color: brown;
+        color: white;
+        margin-top: 30px;
+        margin-left: 70px;
+    }
+    .Projet{
+        background-color: black;
+        color: white;
+        margin-top: 30px;
+        margin-left: 70px;
+    }
+    .desciption span{ 
+        color:rgb(55, 43, 226);
+        font-size:30px;         
+    }
+
+    .desciption .nom{
+        font-size:40px;
+    }
+
+
+    .description, .image {
+        flex: 1;
+        align-items: center;
+        justify-content: center;
+        display: flex;
+        transition: transform 0,3s ease;
+        border-radius: 20px;
+    }
+    img{
+        width:500px ;  
+        border-radius: 90px;
+        display: flex;
+        max-width: 500px;  
+        padding: 50px
+    }
+
+    .apropos{
+        background-color:black;
+        width:100%;
+        height:300px;
+        color:white;
+        text-align:center;
+        padding-top:30px;
+        line-height:1.6;
+        
+    }
+    .apropos p{
+        padding-right:300px;
+        padding-left:300px;
+        padding-top:20px;
+        
+    }
+
+    .annee h3{
+        padding-top:20px;
+
+
+    }
+
+    .apropos .annee{
+        align-items:center;
+        border:2px solid white;
+       margin-right:200px;
+       margin-left:200px;
+       border-radius:30px;
+       box-shadow:10px 3px white;
+       
+
+
+    }
+    .compétences{
+        background-color: white;
+        width: 100%;
+        height: 350px;
+        color: black;
+        text-align: center;
+        padding-top: 30px;
+        line-height: 1,6;
+    }
+    .compétences-texte{
+        padding-top: 20px;
+        font-size: 30px;
+    }
+    .miniprojet{
+        background-color: bisque;
+        width: 100%;
+        height: 600px;
+        color: black;
+        text-align: center;
+        padding-top: 30px;
+        line-height: 1.6;
+    }
+    .miniprojet-texte{
+        padding-top: 20px;
+        font-size: 18px;
+    }
+    .imageb{
+        display: flex;
+        flex-direction: row;
+        text-align: center;
+
+    }
+    .compétences P{
+        font-size: 20px;
+        padding-top: 20px;
+    }
+
+    .moncontact{
+        background-color: black;
+        color: white;
+        width: 100%;
+        height: 300px;
+        text-align: center;
+        padding-top: 30px;
+        line-height: 1.6;
+        
+    }
+    .moncontact-texte{
+        padding-top: 20px;
+    }
+    
